@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorSmoke">#CFCFCF</color>
+    <color name="colorWhiteSmoke">#B0B0B0</color>
+    <color name="colorOnline">#2ECC71</color>
+    <color name="colorDeparted">#E74C3C</color>
+</resources>
